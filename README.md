@@ -37,7 +37,7 @@ My interests span across backend systems, cloud computing, and full-stack develo
 </p>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Finn24-09&layout=compact&theme=radical&hide_border=true" height="200" />
+  <img src="https://gcp-github-readme-stats-63024073627.europe-west4.run.app/api/top-langs/?username=Finn24-09&layout=compact&theme=radical&hide_border=true" height="200" />
 </p>
 
 ## 🚀 About Me
