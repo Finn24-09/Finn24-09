@@ -32,12 +32,12 @@ My interests span across backend systems, cloud computing, and full-stack develo
 ## 📊 GitHub Stats
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Finn24-09&theme=radical"
+  <img src="https://github-stats-extended.vercel.app/api?username=finn24-09&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical"
   height="180" />
 </p>
 
 <p>
-  <img src="https://gcp-github-readme-stats-63024073627.europe-west4.run.app/api/top-langs/?username=Finn24-09&layout=compact&theme=radical&hide_border=true" height="200" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=finn24-09&layout=compact&langs_count=6&theme=radical" height="200" />
 </p>
 
 ## 🚀 About Me
